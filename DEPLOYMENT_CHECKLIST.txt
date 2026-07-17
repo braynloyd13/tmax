@@ -1,0 +1,15 @@
+TMAX BIM SUITE — GOOGLE DRIVE DEPLOYMENT CHECKLIST
+
+[ ] Create a Google Apps Script project
+[ ] Upload/copy Code.gs
+[ ] Upload/copy all HTML files
+[ ] Enable and replace appsscript.json
+[ ] Run setup()
+[ ] Approve Drive and Sheets access
+[ ] Confirm 'TMAX BIM Suite' folder exists in Google Drive
+[ ] Confirm 'TMAX BIM Suite Database' Google Sheet exists
+[ ] Deploy as Web App
+[ ] Restrict access to signed-in Google users or your Workspace domain
+[ ] Open the deployment URL
+[ ] Create the first project
+[ ] Test saving in EIR/BEP and reload to confirm restoration
